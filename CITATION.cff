@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo record for the report and accompanying measurements."
+type: dataset
+title: "Boxed answers under a token limit"
+authors:
+  - family-names: "Latrous"
+    given-names: "Adam"
+    orcid: "https://orcid.org/0009-0000-0051-1220"
+version: "2.0.0"
+date-released: "2026-12-12"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+keywords:
+  - "answer extraction"
+  - "MATH-500"
+  - "reasoning effort"
